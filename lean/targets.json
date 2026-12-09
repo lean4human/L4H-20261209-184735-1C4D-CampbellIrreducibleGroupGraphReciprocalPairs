@@ -9,5 +9,33 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-184735-1C4D-CampbellIrreducibleGroupGraphReciprocalPairs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\Gamma$ be a finite simple graph with $n$ vertices, and let $G\\le \\operatorname{Aut}(\\Gamma)$ act on its vertices. Campbell conjectures that every irreducible reciprocal pair $(\\Gamma,G)$ has one of the following forms.\n\n1. $\\Gamma$ is edgeless and every element of $G$ is even, or $\\Gamma$ is complete and $G$ is the full symmetric group on its vertices.\n2. $\\Gamma$ is a $4$-cycle and $G$ is its full automorphism group.\n3. $\\Gamma$ is a $k$-star and $G$ has the form in Theorem 1. There are $k\\ge 1$ centre vertices forming a clique. The other vertices form an independent set and are adjacent to every centre vertex. For some $r\\ge 1$, the $n-k=r(k+1)$ outer vertices split into $r$ blocks of size $k+1$. The group acts as $S_k$ on the centre, with an independent action $\\overline G$ on the outer vertices. For odd $k$, $(S_{k+1})^r\\le \\overline G\\le S_{k+1}\\wr S_r$. For even $k$, $(S_{k+1})^r\\le \\overline G\\le S_{k+1}\\wr A_r$. Here $A_r$ is the alternating group on the blocks.",
+          "title": "Campbell’s classification conjecture for irreducible group–graph reciprocal pairs",
+          "value": "The conjecture asks whether the known graph and group families exhaust all reciprocal pairs that are irreducible under the two product constructions."
+        },
+        "zh": {
+          "statement": "设 $\\Gamma$ 是有 $n$ 个顶点的有限简单图，$G\\le\\operatorname{Aut}(\\Gamma)$ 作用在顶点集上。Campbell 猜想，每个不可约互反对 $(\\Gamma,G)$ 都属于下列情形之一。\n\n1. $\\Gamma$ 是无边图，且 $G$ 的每个元素都是偶置换。或者，$\\Gamma$ 是完全图，且 $G$ 是顶点集上的全对称群。\n2. $\\Gamma$ 是 $4$-圈，且 $G$ 是它的全自同构群。\n3. $\\Gamma$ 是 $k$-星图，且 $G$ 具有定理 1 所述的形式。中心的 $k\\ge 1$ 个顶点构成团。其余顶点构成独立集，并与每个中心顶点相邻。对某个 $r\\ge 1$，将 $n-k=r(k+1)$ 个外围顶点分成 $r$ 个大小为 $k+1$ 的块。$G$ 在中心上的作用为 $S_k$，在外围上的作用 $\\overline G$ 与中心作用独立。若 $k$ 为奇数，则 $(S_{k+1})^r\\le \\overline G\\le S_{k+1}\\wr S_r$。若 $k$ 为偶数，则 $(S_{k+1})^r\\le \\overline G\\le S_{k+1}\\wr A_r$。 这里 $A_r$ 是块指标集上的交错群。",
+          "title": "Campbell 关于不可约群–图互反对的分类猜想",
+          "value": "这条猜想问，无法按两种乘积分解的互反对，是否恰好由已知的图与置换群族穷尽。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Kirsty Campbell"
+        ],
+        "locator": "§1, p. 3, Definition and unnumbered Conjecture following the Magma search. The k-star case refers to Theorem 1 on p. 2.",
+        "path": "README.md",
+        "prior_credit": "Kirsty Campbell proposed the classification in 2020 and proved the k-star result in Theorem 1 of the same paper. The fixed TrureTuring declaration refutes the classification via a reciprocal pair on the disjoint union of three edges and two four-vertex cliques. Its conjecture predicate accepts additional decompositions and drops the group restrictions in the list, so its refutation implies the refutation of Campbell’s statement.",
+        "revision": "a77017a9222f3ca4aebcbe74c4f5a8a07e869d2e",
+        "sha256": "28c5f20202486592f8dbd64549107c57f39927f40cd5bebeae56c3e56f9dce45"
+      },
+      "state": "preparing",
+      "target_digest": "0f334ea0b53e9dd80933f543a6dd6476fed03942b656c8af927174335737b6de"
+    }
+  }
 }
