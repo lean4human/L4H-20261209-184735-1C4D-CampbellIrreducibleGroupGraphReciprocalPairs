@@ -24,6 +24,30 @@
           "value": "这条猜想问，无法按两种乘积分解的互反对，是否恰好由已知的图与置换群族穷尽。"
         }
       },
+      "review": {
+        "boundary_cases": "Surjective partitions require at least two nonempty parts, so singleton graphs cannot decompose. A cycle quotient with a loop contributes zero. The k-star coordinates force a positive block count and include the one-block case.",
+        "correspondence": {
+          "conclusion": "Every qualifying pair has an edgeless graph and even vertex group, a complete graph and the full symmetric group, a four-cycle and its full automorphism group, or the stated k-star graph and group action.",
+          "correspondence": "The finite binders and implications match the conjecture. The fixed-colouring counts evaluate the quotient polynomials, and the k-star coordinates encode the full direct and wreath factors of Theorem 1.",
+          "definitions": "The finite graph with its automorphism subgroup, fixed proper colourings and both group-summed polynomials follow pages 1–2. The two reducibility branches follow Definition (1) and (2) on page 3.",
+          "hypotheses": "Every group element preserves adjacency, the signed polynomial identity holds at every positive integer, and the graph action admits neither of the two nontrivial decompositions.",
+          "reviewer": "site-review-uNqIBdEbA54FGZ38vlwpR_p9k1X7IMCjzo_Sm5BECnE",
+          "scope": "The target is the complete universal implication of Campbell’s irreducible classification. Cameron and Semeraro’s question on all reciprocal pairs supplies the broader context.",
+          "source_statement": "Kirsty Campbell, arXiv:2005.13566v1, Section 1, page 3, the unnumbered conjecture following the irreducibility definition and Magma discussion. The list refers to Theorem 1 on page 2."
+        },
+        "dependencies": "The frozen target imports Mathlib and defines all source predicates locally. The separately pinned TrureTuring theorem negates a consequence obtained by relaxing the listed cases and admitting more decomposition witnesses.",
+        "domains": "Finite simple graphs with finite permutation subgroups of vertex automorphisms. The graph and group actions are invariant under relabelling, and the classical finite setting supplies the required decidability instances.",
+        "evidence": {
+          "audit_sha256": "afa77f5e155d58b1b395b19cd40377a0af4cad8c1defb7955946d536b8a35f7c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b76760016889243ba521724567659dc3f29560474239ad52038cfd14c1204373"
+        },
+        "nonvacuity": "The one-vertex graph with the trivial group is reciprocal and admits no partition into two nonempty parts. The paper’s four-cycle with its full automorphism group also gives a qualifying connected pair.",
+        "preparer": "site-publication-a77017a9222f3ca4aebcbe74c4f5a8a07e869d2e",
+        "reviewer": "site-review-uNqIBdEbA54FGZ38vlwpR_p9k1X7IMCjzo_Sm5BECnE",
+        "source_sha256": "28c5f20202486592f8dbd64549107c57f39927f40cd5bebeae56c3e56f9dce45",
+        "target_digest": "0f334ea0b53e9dd80933f543a6dd6476fed03942b656c8af927174335737b6de"
+      },
       "source": {
         "authors": [
           "Kirsty Campbell"
@@ -34,7 +58,7 @@
         "revision": "a77017a9222f3ca4aebcbe74c4f5a8a07e869d2e",
         "sha256": "28c5f20202486592f8dbd64549107c57f39927f40cd5bebeae56c3e56f9dce45"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0f334ea0b53e9dd80933f543a6dd6476fed03942b656c8af927174335737b6de"
     }
   }
